@@ -1,0 +1,11 @@
+Site,Description,Location,FromDate,FromTime,ToDate,ToTime,Vehicle Group,Bluu Vehicle Group,Price,Extract Date-Time,Return Message
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240927,12:00,20240930,10:00,,,,2024/02/01 11:51:11.69,"element click intercepted: Element <a class=""ui-datepicker-next ui-corner-all ui-state-disabled"" title=""Next"">...</a> is not clickable at point (677, 267). Other element would receive the click: <div class=""ui-datepicker-header ui-widget-header ui-helper-clearfix ui-corner-all"">...</div>
+  (Session info: chrome=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <a class=""ui-datepicker-next ui-corner-all ui-state-disabled"" title=""Next"">...</a> is not clickable at point (677, 267). Other element would receive the click: <div class=""ui-datepicker-header ui-widget-header ui-helper-clearfix ui-corner-all"">...</div>
+  (Session info: chrome=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 124
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"

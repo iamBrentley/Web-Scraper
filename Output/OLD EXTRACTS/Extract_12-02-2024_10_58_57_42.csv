@@ -1,0 +1,41 @@
+Site,Description,Location,FromDate,FromTime,ToDate,ToTime,Vehicle Group,Bluu Vehicle Group,Price,Extract Date-Time,Return Message
+https://www.budget.co.za,5 Day Rental,Walvis Bay,20240224,10:00,20240229,10:00,,,,50:51.0,"element click intercepted: Element <input type=""text"" id=""pickupdatepicker"" name=""etaDate"" readonly=""readonly"" class=""hasDatepicker""> is not clickable at point (825, 356). Other element would receive the click: <div class=""loader"" style="""">...</div>
+  (Session info: chrome=121.0.6167.161)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <input type=""text"" id=""pickupdatepicker"" name=""etaDate"" readonly=""readonly"" class=""hasDatepicker""> is not clickable at point (825, 356). Other element would receive the click: <div class=""loader"" style="""">...</div>
+  (Session info: chrome=121.0.6167.161)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at DynamicWebScraping.BudgetExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\BudgetExtract.cs:line 69
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 313"
+https://www.budget.co.za,5 Day Rental,Walvis Bay,20250126,10:00,20250131,10:00,,,,50:51.0,"Sorry, the location is closed on the chosen time/date. Please choose a different time/date."
+https://www.budget.co.za,7 Day Rental,Walvis Bay,20240623,10:00,20240630,10:00,,,,50:51.0,"Sorry, the location is closed on the chosen time/date. Please choose a different time/date."
+https://www.budget.co.za,5 Day Rental,Walvis Bay,20240526,10:00,20240531,10:00,,,,50:51.0,"Sorry, the location is closed on the chosen time/date. Please choose a different time/date."
+https://www.budget.co.za,7 Day Rental,Walvis Bay,20240824,10:00,20240831,10:00,,,,50:51.0,"Sorry, the location is closed on the chosen time/date. Please choose a different time/date."
+https://www.budget.co.za,5 Day Rental,Walvis Bay,20241026,10:00,20241031,10:00,,,,50:51.0,"Sorry, the location is closed on the chosen time/date. Please choose a different time/date."
+https://www.budget.co.za,7 Day Rental,Walvis Bay,20241123,10:00,20241130,10:00,,,,50:51.0,"Sorry, the location is closed on the chosen time/date. Please choose a different time/date."
+https://www.europcar.co.za,Weekend Rental,Walvisbay International ,20250124,12:00,20250127,10:00,C,C,2753,12:58.9,
+https://www.europcar.co.za,Weekend Rental,Walvisbay International ,20250124,12:00,20250127,10:00,M,K,3686,12:58.9,
+https://www.europcar.co.za,Weekend Rental,Walvisbay International ,20250124,12:00,20250127,10:00,R,L,4847,12:58.9,
+https://www.europcar.co.za,Weekend Rental,Walvisbay International ,20250124,12:00,20250127,10:00,W,1M,5963,12:58.9,
+https://www.europcar.co.za,Weekend Rental,Walvisbay International ,20250124,12:00,20250127,10:00,U,Not Found,6260,12:58.9,
+https://www.europcar.co.za,Weekend Rental,Walvisbay International ,20250124,12:00,20250127,10:00,E,P,8630,12:58.9,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,A,A,1389,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,B,B,1644,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,R,Not Found,1938,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,C,C,1863,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,W,Not Found,2694,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,D,D,2484,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,E,E,2694,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,G,J,6222,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,U,Not Found,3627,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,N,I,4170,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,K,L,6222,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,L,Not Found,11529,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,I,Not Found,3495,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,QA,P,7035,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,YE,Not Found,7035,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,V,1M,6531,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,H,Not Found,3282,18:21.0,
+https://www.firstcarrental.co.za,Weekend Rental,Johannesburg-Airport - OR Tambo (JNB),20240329,12:00,20240401,10:00,J,Not Found,3372,18:21.0,

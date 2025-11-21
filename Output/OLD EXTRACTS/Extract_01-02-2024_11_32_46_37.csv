@@ -1,0 +1,520 @@
+Site,Description,Location,FromDate,FromTime,ToDate,ToTime,Vehicle Group,Bluu Vehicle Group,Price,Extract Date-Time,Return Message
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,A,A,"1,107.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,A1,Not Found,"1,218.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,B,B,"1,399.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,C,C,"1,385.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,C1,Not Found,"1,906.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,D,Not Found,"1,544.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,K,Not Found,"2,446.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,H,Not Found,"1,610.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,I,D,"2,242.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,E,E,"1,958.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,L,Not Found,"2,440.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,O,K,"2,251.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,F,J,"4,441.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,DI,Not Found,"4,037.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,DM,Not Found,"4,001.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,DH,Not Found,"4,560.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,J,Not Found,"5,961.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,J1,I,"6,641.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,XT,Not Found,"7,471.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,M,Not Found,"5,066.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,N,P,"6,473.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,R,Not Found,"1,546.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240621,12:00,20240624,10:00,T,Not Found,"1,647.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,A,A,"1,659.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,A1,Not Found,"1,824.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,B,B,"2,099.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,C,C,"2,079.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,C1,Not Found,"2,859.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,D,Not Found,"2,319.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,K,Not Found,"3,670.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,H,Not Found,"2,414.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,I,D,"3,366.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,E,E,"2,936.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,L,Not Found,"3,664.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,O,K,"3,375.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,F,J,"6,662.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,DI,Not Found,"6,060.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,DM,Not Found,"6,002.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,DH,Not Found,"6,839.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,J,Not Found,"8,944.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,J1,I,"9,960.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,XT,Not Found,"11,204.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,M,Not Found,"7,600.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,N,P,"9,713.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,R,Not Found,"2,320.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240624,10:00,20240629,10:00,T,Not Found,"2,472.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,A,A,"2,323.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,A1,Not Found,"2,555.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,B,B,"2,940.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,C,C,"2,911.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,C1,Not Found,"4,003.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,D,Not Found,"3,247.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,K,Not Found,"5,138.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,H,Not Found,"3,381.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,I,D,"4,713.79",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,E,E,"4,110.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,L,Not Found,"5,131.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,O,K,"4,726.37",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,F,J,"9,326.79",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,DI,Not Found,"8,485.39",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,DM,Not Found,"8,404.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,DH,Not Found,"9,575.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,J,Not Found,"12,521.60",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,J1,I,"13,943.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,XT,Not Found,"15,685.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,M,Not Found,"10,640.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,N,P,"13,599.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,R,Not Found,"3,249.41",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240623,10:00,20240630,10:00,T,Not Found,"3,462.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,A,A,"1,107.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,A1,Not Found,"1,218.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,B,B,"1,331.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,C,C,897.02,2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,C1,Not Found,"1,341.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,D,Not Found,"1,046.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,K,Not Found,"2,446.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,H,Not Found,"1,455.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,I,D,"2,242.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,E,E,"2,061.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,L,Not Found,"2,690.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,O,K,"2,251.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,F,J,"5,952.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,DI,Not Found,"5,154.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,DM,Not Found,"4,631.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,DH,Not Found,"5,278.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,J,Not Found,"6,573.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,J1,I,"7,321.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,XT,Not Found,"7,844.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,Y,Not Found,"7,421.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,M,Not Found,"4,826.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,N,P,"7,869.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,R,Not Found,"1,546.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,R1,Not Found,"2,485.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240621,12:00,20240624,10:00,T,Not Found,"1,647.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,A,A,"1,659.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,A1,Not Found,"1,824.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,B,B,"2,000.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,C,C,"1,495.03",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,C1,Not Found,"2,012.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,D,Not Found,"1,745.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,K,Not Found,"3,670.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,H,Not Found,"2,184.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,I,D,"3,366.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,E,E,"3,090.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,L,Not Found,"4,040.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,O,K,"3,375.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,F,J,"8,928.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,DI,Not Found,"7,734.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,DM,Not Found,"6,948.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,DH,Not Found,"7,917.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,J,Not Found,"9,861.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,J1,I,"10,980.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,XT,Not Found,"11,763.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,Y,Not Found,"11,128.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,M,Not Found,"7,238.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,N,P,"11,807.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,R,Not Found,"2,320.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,R1,Not Found,"3,729.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240624,10:00,20240629,10:00,T,Not Found,"2,472.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,A,A,"2,323.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,A1,Not Found,"2,555.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,B,B,"2,800.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,C,C,"2,093.05",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,C1,Not Found,"2,818.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,D,Not Found,"2,443.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,K,Not Found,"5,138.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,H,Not Found,"3,058.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,I,D,"4,713.79",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,E,E,"4,327.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,L,Not Found,"5,656.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,O,K,"4,726.37",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,F,J,"12,499.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,DI,Not Found,"10,828.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,DM,Not Found,"9,728.61",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,DH,Not Found,"11,085.21",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,J,Not Found,"13,805.39",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,J1,I,"15,373.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,XT,Not Found,"16,469.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,Y,Not Found,"15,579.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,M,Not Found,"10,133.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,N,P,"16,531.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,R,Not Found,"3,249.41",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,R1,Not Found,"5,220.61",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240623,10:00,20240630,10:00,T,Not Found,"3,462.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,A,A,998.99,2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,A1,Not Found,"1,156.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,B,B,"1,399.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,C,C,897.02,2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,C1,Not Found,"1,341.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,D,Not Found,"1,046.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,K,Not Found,"2,853.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,H,Not Found,"1,455.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,I,D,"1,937.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,E,E,"2,168.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,L,Not Found,"1,893.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,O,K,"2,251.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,F,J,"4,664.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,DI,Not Found,"4,452.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,DM,Not Found,"3,133.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,DH,Not Found,"3,062.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,J,Not Found,"4,904.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,J1,I,"5,464.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,XT,Not Found,"6,453.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,M,Not Found,"5,319.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,N,P,"6,473.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,R,Not Found,"1,399.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240621,12:00,20240624,10:00,T,Not Found,"1,491.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,A,A,"1,497.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,A1,Not Found,"1,733.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,B,B,"2,099.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,C,C,"1,495.03",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,C1,Not Found,"2,012.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,D,Not Found,"1,745.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,K,Not Found,"4,280.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,H,Not Found,"2,184.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,I,D,"2,908.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,E,E,"3,253.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,L,Not Found,"2,843.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,O,K,"3,375.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,F,J,"6,994.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,DI,Not Found,"6,681.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,DM,Not Found,"4,703.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,DH,Not Found,"4,595.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,J,Not Found,"7,358.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,J1,I,"8,193.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,XT,Not Found,"9,677.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,M,Not Found,"7,980.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,N,P,"9,713.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,R,Not Found,"2,099.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240624,10:00,20240629,10:00,T,Not Found,"2,236.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,A,A,"2,097.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,A1,Not Found,"2,427.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,B,B,"2,940.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,C,C,"2,093.05",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,C1,Not Found,"2,818.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,D,Not Found,"2,443.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,K,Not Found,"5,991.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,H,Not Found,"3,058.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,I,D,"4,072.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,E,E,"4,555.60",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,L,Not Found,"3,980.21",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,O,K,"4,726.37",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,F,J,"9,793.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,DI,Not Found,"9,354.78",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,DM,Not Found,"6,585.61",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,DH,Not Found,"6,432.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,J,Not Found,"10,301.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,J1,I,"11,471.58",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,XT,Not Found,"13,549.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,M,Not Found,"11,172.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,N,P,"13,599.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,R,Not Found,"2,940.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240623,10:00,20240630,10:00,T,Not Found,"3,131.81",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,A,A,"1,107.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,A1,Not Found,"1,218.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,B,B,"1,331.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,C,C,897.02,2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,C1,Not Found,"1,341.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,D,Not Found,"1,046.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,K,Not Found,"2,446.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,H,Not Found,"1,455.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,I,D,"2,242.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,E,E,"2,061.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,L,Not Found,"2,690.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,O,K,"2,251.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,F,J,"5,952.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,DI,Not Found,"5,154.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,DM,Not Found,"4,631.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,DH,Not Found,"5,278.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,J,Not Found,"6,573.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,J1,I,"7,321.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,XT,Not Found,"7,844.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,Y,Not Found,"7,421.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,M,Not Found,"4,826.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,N,P,"7,869.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,R,Not Found,"1,546.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,R1,Not Found,"2,485.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240524,12:00,20240527,10:00,T,Not Found,"1,647.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,A,A,"1,659.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,A1,Not Found,"1,824.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,B,B,"2,000.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,C,C,"1,495.03",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,C1,Not Found,"2,012.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,D,Not Found,"1,745.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,K,Not Found,"3,670.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,H,Not Found,"2,184.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,I,D,"3,366.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,E,E,"3,090.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,L,Not Found,"4,040.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,O,K,"3,375.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,F,J,"8,928.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,DI,Not Found,"7,734.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,DM,Not Found,"6,948.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,DH,Not Found,"7,917.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,J,Not Found,"9,861.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,J1,I,"10,980.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,XT,Not Found,"11,763.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,Y,Not Found,"11,128.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,M,Not Found,"7,238.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,N,P,"11,807.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,R,Not Found,"2,320.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,R1,Not Found,"3,729.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240526,10:00,20240531,10:00,T,Not Found,"2,472.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,A,A,"2,323.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,A1,Not Found,"2,555.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,B,B,"2,800.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,C,C,"2,093.05",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,C1,Not Found,"2,818.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,D,Not Found,"2,443.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,K,Not Found,"5,138.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,H,Not Found,"3,058.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,I,D,"4,713.79",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,E,E,"4,327.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,L,Not Found,"5,656.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,O,K,"4,726.37",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,F,J,"12,499.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,DI,Not Found,"10,828.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,DM,Not Found,"9,728.61",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,DH,Not Found,"11,085.21",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,J,Not Found,"13,805.39",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,J1,I,"15,373.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,XT,Not Found,"16,469.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,Y,Not Found,"15,579.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,M,Not Found,"10,133.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,N,P,"16,531.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,R,Not Found,"3,249.41",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,R1,Not Found,"5,220.61",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240524,10:00,20240531,10:00,T,Not Found,"3,462.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,A,A,"1,107.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,A1,Not Found,"1,218.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,B,B,"1,331.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,C,C,897.02,2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,C1,Not Found,"1,341.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,D,Not Found,"1,046.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,K,Not Found,"3,003.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,H,Not Found,"1,455.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,I,D,"2,242.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,E,E,"2,061.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,L,Not Found,"2,098.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,O,K,"2,625.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,F,J,"4,897.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,DI,Not Found,"4,674.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,DM,Not Found,"4,631.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,DH,Not Found,"5,278.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,J,Not Found,"6,573.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,J1,I,"7,321.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,XT,Not Found,"7,844.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,Y,Not Found,"7,421.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,M,Not Found,"4,826.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,N,P,"6,473.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,R,Not Found,"1,546.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,R1,Not Found,"2,485.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240426,12:00,20240429,10:00,T,Not Found,"1,647.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,A,A,"1,659.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,A1,Not Found,"1,824.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,B,B,"2,000.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,C,C,"1,495.03",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,C1,Not Found,"2,012.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,D,Not Found,"1,745.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,K,Not Found,"4,504.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,H,Not Found,"2,184.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,I,D,"3,366.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,E,E,"3,090.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,L,Not Found,"3,150.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,O,K,"3,937.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,F,J,"7,344.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,DI,Not Found,"7,016.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,DM,Not Found,"6,948.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,DH,Not Found,"7,917.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,J,Not Found,"9,861.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,J1,I,"10,980.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,XT,Not Found,"11,763.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,Y,Not Found,"11,128.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,M,Not Found,"7,238.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,N,P,"9,713.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,R,Not Found,"2,320.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,R1,Not Found,"3,729.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240425,10:00,20240430,10:00,T,Not Found,"2,472.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,A,A,"2,323.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,A1,Not Found,"2,555.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,B,B,"2,800.01",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,C,C,"2,093.05",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,C1,Not Found,"2,818.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,D,Not Found,"2,443.00",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,K,Not Found,"6,306.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,H,Not Found,"3,058.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,I,D,"4,713.79",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,E,E,"4,327.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,L,Not Found,"4,409.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,O,K,"5,513.19",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,F,J,"10,282.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,DI,Not Found,"9,822.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,DM,Not Found,"9,728.61",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,DH,Not Found,"11,085.21",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,J,Not Found,"13,805.39",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,J1,I,"15,373.40",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,XT,Not Found,"16,469.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,Y,Not Found,"15,579.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,M,Not Found,"10,133.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,N,P,"13,599.59",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,R,Not Found,"3,249.41",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,R1,Not Found,"5,220.61",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240423,10:00,20240430,10:00,T,Not Found,"3,462.20",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,King Shaka International Airport,20240823,12:00,20240826,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (185, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (185, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,5 Day Rental,King Shaka International Airport,20240826,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (44, 268). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (44, 268). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,7 Day Rental,King Shaka International Airport,20240824,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (221, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (221, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,Weekend Rental,Cape Town International Airport,20240823,12:00,20240826,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (185, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (185, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,5 Day Rental,Cape Town International Airport,20240826,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (44, 268). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (44, 268). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,7 Day Rental,Cape Town International Airport,20240824,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (221, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (221, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,Weekend Rental,O.R. Tambo International Airport,20240823,12:00,20240826,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (185, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (185, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,5 Day Rental,O.R. Tambo International Airport,20240826,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (44, 268). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (44, 268). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,7 Day Rental,O.R. Tambo International Airport,20240824,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (221, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (221, 228). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,A,A,"1,618.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,B,B,"1,682.08",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,C,C,"1,831.50",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,O,K,"3,164.98",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,K,Not Found,"3,281.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,DF,Not Found,"4,680.26",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,DH,Not Found,"3,683.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240621,12:00,20240624,10:00,J1,I,"5,150.99",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,A,A,"2,619.62",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,B,B,"2,730.02",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,C,C,"2,975.53",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,O,K,"5,120.02",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,K,Not Found,"5,304.96",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,DF,Not Found,"7,559.10",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,DH,Not Found,"5,955.05",2024/02/01 11:16:26.43,
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240624,10:00,20240629,10:00,J1,I,"8,330.03",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,A,A,"3,667.47",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,B,B,"3,822.03",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,C,C,"4,165.74",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,O,K,"7,168.03",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,K,Not Found,"7,426.95",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,DF,Not Found,"10,582.76",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,DH,Not Found,"8,337.06",2024/02/01 11:16:26.43,
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240623,10:00,20240630,10:00,J1,I,"11,662.04",2024/02/01 11:16:26.43,
+https://www.sani.co.za,Weekend Rental,Hosea Kutako Int Airport,20240823,12:00,20240826,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (198, 232). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (198, 232). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,5 Day Rental,Hosea Kutako Int Airport,20240826,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (46, 272). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (46, 272). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"
+https://www.sani.co.za,7 Day Rental,Hosea Kutako Int Airport,20240824,10:00,20240831,10:00,,,,2024/02/01 11:16:26.43,"element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (235, 232). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)-OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <td class="" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "">...</td> is not clickable at point (235, 232). Other element would receive the click: <table class=""ui-datepicker-calendar"">...</table>
+  (Session info: chrome-headless-shell=121.0.6167.86)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at WebScraping.ThriftyExtract.SelectDate(ChromeOptions options, IWebDriver driver, Int32 rowNo, WebDriverWait wait, String month, String day, Boolean found) in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 304
+   at WebScraping.ThriftyExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\ThriftyExtract.cs:line 121
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 343"

@@ -1,0 +1,14 @@
+Site,Description,Location,FromDate,FromTime,ToDate,ToTime,Vehicle Group,Bluu Vehicle Group,Price,Extract Date-Time,Return Message
+https://www.hertz.co.za,7 Day Rental,OR Tambo Airport (Johannesburg),20240222,10:00,20240229,10:00,,,,2024/02/07 14:00:21.15,"stale element reference: stale element not found
+  (Session info: chrome=121.0.6167.140)-OpenQA.Selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=121.0.6167.140)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebElement.FindElement(By by)
+   at DynamicWebScraping.HertzExtract.Extract() in C:\Users\brentleym\source\repos\WebScraping\HertzExtract.cs:line 247
+   at DynamicWebScraping.Program.Scrape(List`1 checkParms, List`1 vehGroups, ILogger _logger, IConfiguration config) in C:\Users\brentleym\source\repos\WebScraping\Program.cs:line 328"
